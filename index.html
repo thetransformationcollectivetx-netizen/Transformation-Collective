@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Transformation Collective</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101820;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #17232d;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #76d64b;
+      margin-bottom: 5px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #76d64b;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(
+        135deg,
+        #17232d,
+        #254b36
+      );
+    }
+
+    .hero h2 {
+      font-size: 38px;
+      color: #76d64b;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 650px;
+      margin: auto;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #76d64b;
+      margin-bottom: 35px;
+    }
+
+    .business-grid {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(250px, 1fr)
+      );
+      gap: 25px;
+    }
+
+    .business-card {
+      background: #1c2a35;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid #345043;
+    }
+
+    .business-card h3 {
+      color: #76d64b;
+    }
+
+    .business-icon {
+      font-size: 48px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 22px;
+      background: #76d64b;
+      color: #101820;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+    .button:hover {
+      background: #a4f27d;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    footer {
+      text-align: center;
+      background: #17232d;
+      padding: 30px 20px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 29px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TRANSFORMATION COLLECTIVE</h1>
+
+    <p>Transforming Lives • Health • Spaces</p>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#businesses">Our Businesses</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <h2>Welcome to Transformation Collective</h2>
+
+      <p>
+        One vision. Multiple ways to transform.
+        Dedicated to improving lives through
+        fitness, functional wellness, and
+        exceptional outdoor services.
+      </p>
+
+      <a href="#businesses" class="button">
+        Explore Our Businesses
+      </a>
+    </section>
+
+    <section class="container" id="businesses">
+
+      <h2 class="section-title">
+        Our Businesses
+      </h2>
+
+      <div class="business-grid">
+
+        <div class="business-card">
+          <div class="business-icon">🏋🏾</div>
+
+          <h3>FIT CAMP Transformation Center</h3>
+
+          <p>
+            Personal training, group fitness,
+            athletic development, and
+            accountability-focused coaching.
+          </p>
+
+          <a href="#contact" class="button">
+            Explore Fitness
+          </a>
+        </div>
+
+        <div class="business-card">
+          <div class="business-icon">🥤</div>
+
+          <h3>Taste of Transformation</h3>
+
+          <p>
+            Functional hydration teas,
+            performance and wellness beverages,
+            and protein-fueled refreshments.
+          </p>
+
+          <a href="#contact" class="button">
+            Explore Drinks
+          </a>
+        </div>
+
+        <div class="business-card">
+          <div class="business-icon">🌳</div>
+
+          <h3>Transformation Outdoor Solutions</h3>
+
+          <p>
+            Lawn maintenance, landscaping,
+            property restoration, cleanups,
+            and outdoor property solutions.
+          </p>
+
+          <a href="#contact" class="button">
+            Explore Outdoor Services
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="container" id="about">
+
+      <h2 class="section-title">
+        About Transformation Collective
+      </h2>
+
+      <div class="about">
+        <p>
+          Transformation Collective brings
+          together businesses built around
+          service, excellence, and meaningful
+          transformation.
+        </p>
+
+        <p>
+          From helping individuals improve
+          their physical health to providing
+          functional beverages and transforming
+          outdoor spaces, our mission is to
+          make a positive difference in the
+          communities we serve.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="container" id="contact">
+
+      <h2 class="section-title">
+        Connect With Us
+      </h2>
+
+      <div class="about">
+
+        <p>
+          Interested in our services?
+          We'd love to hear from you.
+        </p>
+
+        <a
+          href="mailto:TheTransformationCollectiveTX@gmail.com"
+          class="button"
+        >
+          Contact Transformation Collective
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p>
+      © <span id="year"></span>
+      Transformation Collective
+    </p>
+
+    <p>
+      Transforming Lives • Health • Spaces
+    </p>
+
+    <p>Dayton, Texas</p>
+
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
