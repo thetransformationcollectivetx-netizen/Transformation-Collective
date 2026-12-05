@@ -502,7 +502,7 @@ Dayton, Texas & Surrounding Areas
     Let's Transform It!
   </p>
 
-  <form
+  <form id="estimate-form"
     action="https://formspree.io/f/mvkrpjlq"
     method="POST"
     style="max-width:600px;margin:30px auto;text-align:left;"
@@ -642,6 +642,48 @@ LET'S GROOOOOOW!
 </p>
 
 </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+  const form = document.getElementById("estimate-form");
+
+  if (!form) return;
+
+  form.addEventListener("submit", async function (event) {
+    event.preventDefault();
+
+    const button = form.querySelector('button[type="submit"]');
+    const originalText = button.textContent;
+
+    button.disabled = true;
+    button.textContent = "Submitting Request...";
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: {
+          "Accept": "application/json"
+        }
+      });
+
+      if (response.ok) {
+        window.location.href = "thank-you.html";
+      } else {
+        throw new Error("Submission failed");
+      }
+
+    } catch (error) {
+      alert(
+        "Your request could not be confirmed. Please try again. If the problem continues, contact us directly."
+      );
+
+      button.disabled = false;
+      button.textContent = originalText;
+    }
+  });
+
+});
+</script>
 </body>
   </html>
