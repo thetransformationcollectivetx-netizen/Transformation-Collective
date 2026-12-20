@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FIT CAMP Transformation Center | Dayton, Texas</title>
+
+<meta name="description" content="FIT CAMP Transformation Center offers group fitness, personal training, youth athlete development and nutrition coaching in Dayton, Texas. Begin your transformation today.">
+
+<meta name="theme-color" content="#171717">
+
+<style>
+
+:root {
+  --purple: #a020f0;
+  --green: #b5ff00;
+  --silver: #dddddd;
+  --black: #090909;
+  --panel: #191919;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+nav {
+  background: #111;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 2px solid var(--purple);
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 7px 10px;
+}
+
+nav a:hover {
+  color: var(--green);
+}
+
+.hero {
+  padding: 75px 20px;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at top,
+    #39104f,
+    #101010 65%
+  );
+  border-bottom: 3px solid var(--green);
+}
+
+.hero h1 {
+  font-size: clamp(55px, 12vw, 105px);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+  margin: 10px 0;
+  color: white;
+  text-shadow: 3px 3px 0 var(--purple);
+}
+
+.hero h2 {
+  color: var(--green);
+  letter-spacing: 3px;
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 19px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--green);
+  color: black;
+  padding: 13px 24px;
+  margin: 8px 4px;
+  border-radius: 7px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button-purple {
+  background: #7922bd;
+  color: white;
+}
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 45px 18px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: clamp(27px, 6vw, 42px);
+  color: var(--green);
+  text-transform: uppercase;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--silver);
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+}
+
+.grid .card {
+  margin: 0;
+}
+
+.card h3 {
+  color: var(--green);
+  margin-top: 0;
+}
+
+.today {
+  border: 2px solid var(--green);
+  text-align: center;
+  background: #171f0b;
+}
+
+.today h3 {
+  color: var(--green);
+  font-size: 26px;
+}
+
+.schedule-day {
+  border-left: 4px solid var(--purple);
+}
+
+.schedule-day p {
+  margin: 5px 0;
+}
+
+.schedule-day a {
+  color: var(--green);
+}
+
+.price {
+  font-size: 36px;
+  font-weight: bold;
+  color: var(--green);
+  margin: 10px 0;
+}
+
+.price-card {
+  text-align: center;
+}
+
+.silver {
+  border: 2px solid #c0c0c0;
+}
+
+.gold {
+  border: 2px solid #ffd700;
+}
+
+.platinum {
+  border: 2px solid #c7e8ff;
+}
+
+.promo {
+  border: 2px solid var(--purple);
+  background: linear-gradient(
+    135deg,
+    #2b103d,
+    #151515
+  );
+  text-align: center;
+}
+
+.promo-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--green);
+}
+
+.highlight {
+  color: var(--green);
+  font-weight: bold;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+}
+
+th, td {
+  padding: 13px;
+  border: 1px solid #444;
+  text-align: center;
+}
+
+th {
+  background: #4a176c;
+  color: white;
+}
+
+.notice {
+  background: #242424;
+  padding: 15px;
+  border-left: 4px solid var(--green);
+  margin-top: 20px;
+}
+
+footer {
+  background: #111;
+  text-align: center;
+  padding: 35px 15px;
+  border-top: 3px solid var(--purple);
+}
+
+footer a {
+  color: var(--green);
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 35px 15px;
+  }
+
+  .hero {
+    padding: 50px 15px;
+  }
+
+  th, td {
+    padding: 9px;
+    font-size: 13px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Transformation Collective</a>
+  <a href="#schedule">Schedule</a>
+  <a href="#pricing">Memberships</a>
+  <a href="#fitsquad">FIT SQUAD</a>
+  <a href="#personal">Personal Training</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="hero">
+
+  <p>ESTABLISHED 2014 | DAYTON, TEXAS</p>
+
+  <h1>FIT CAMP</h1>
+
+  <h2>TRANSFORMATION CENTER</h2>
+
+  <p>
+    Reclaim your physical abilities.
+    Develop your potential.
+    Become stronger, healthier and more capable.
+  </p>
+
+  <a class="button"
+     href="https://form.jotform.com/213483006627150">
+     START YOUR FREE TRIAL
+  </a>
+
+  <a class="button button-purple"
+     href="#pricing">
+     EXPLORE MEMBERSHIPS
+  </a>
+
+  <p class="highlight">
+    LET'S GROOOOOOOOOOW!
+  </p>
+
+</header>
+
+<section id="today">
+
+  <div class
