@@ -9,7 +9,57 @@
 <meta name="description" content="FIT CAMP Transformation Center offers group fitness, personal training, youth athlete development and nutrition coaching in Dayton, Texas. Begin your transformation today.">
 
 <meta name="theme-color" content="#171717">
+.transformation-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 1100px;
+    margin: 25px auto;
+}
 
+.transformation-gallery a {
+    display: block;
+    background: #111;
+    border: 2px solid #9228d9;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.transformation-gallery a:hover {
+    transform: scale(1.03);
+    border-color: #b6ff00;
+}
+
+.transformation-gallery img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+}
+
+.transformation-section {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.transformation-section h2 {
+    color: #b6ff00;
+    font-size: 28px;
+}
+
+.transformation-disclaimer {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .transformation-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
 <style>
 
 :root {
